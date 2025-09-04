@@ -1,0 +1,16 @@
+{
+  "name": "rahul-sharma-thoughts",
+  "version": "1.0.0",
+  "description": "A personal blog website for Rahul Sharma to share thoughts and ideas.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build step not defined yet.'"
+  },
+  "author": "Rahul Sharma",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
